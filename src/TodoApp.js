@@ -3,14 +3,12 @@ import axios from 'axios';
 import { Button, TextField, Container, Typography, Grid, Card, CardContent, IconButton } from '@mui/material';
 import { Delete } from '@mui/icons-material';
 import { Box } from '@mui/material';
-import config from './config'; // Import the config file with environment variable support
 
 // Use the config to define API URLs
-const BASE_URL = "http://4.187.137.155";
+const GET_TASKS_API_BASE_URL = '/get';
+const CREATE_TASK_API_BASE_URL = '/add';
+const DELETE_TASK_API_BASE_URL = '/delete';
 
-const GET_TASKS_API_BASE_URL = `${BASE_URL}/get`;
-const CREATE_TASK_API_BASE_URL = `${BASE_URL}/add`;
-const DELETE_TASK_API_BASE_URL = `${BASE_URL}/delete`;
 
 //Update Task Functionality is Work In Progress
 // const UPDATE_TASK_API_BASE_URL = '';
